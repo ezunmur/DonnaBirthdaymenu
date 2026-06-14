@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Los 25 de Donna - Menú de Cócteles</title>
+    <style>
+        /* Importando fuentes elegantes */
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,600&family=Poppins:wght@300;400&display=swap');
+
+        :root {
+            --bg-pink: #fef6f8;
+            --rose-gold: #b76e79;
+            --dark-pink: #5e273b;
+            --card-bg: #ffffff;
+            --text-main: #4a4a4a;
+            --text-muted: #888888;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--bg-pink);
+            color: var(--text-main);
+            font-family: 'Poppins', sans-serif;
+            padding: 30px 15px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            /* Fondo con un degradado radial muy suave para dar profundidad */
+            background-image: radial-gradient(circle at top center, #ffffff 0%, #fef6f8 70%);
+            min-height: 100vh;
+        }
+
+        /* Encabezado Elegante */
+        header {
+            text-align: center;
+            margin-bottom: 35px;
+            width: 100%;
+            max-width: 450px;
+        }
+
+        header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.6rem;
+            color: var(--dark-pink);
+            margin-bottom: 5px;
+            line-height: 1.1;
+        }
+
+        header p {
+            color: var(--rose-gold);
+            font-size: 0.85rem;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            font-weight: 400;
+            margin-top: 8px;
+        }
+
+        .divider {
+            height: 1px;
+            width: 80px;
+            background-color: var(--rose-gold);
+            margin: 20px auto;
+            opacity: 0.6;
+        }
+
+        /* Contenedor Principal */
+        main {
+            width: 100%;
+            max-width: 450px;
+        }
+
+        /* Títulos de Categorías */
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.4rem;
+            color: var(--rose-gold);
+            margin: 30px 0 15px;
+            text-align: center;
+            font-style: italic;
+        }
+
+        /* Tarjetas de Cócteles */
+        .menu-item {
+            background: var(--card-bg);
+            border: 1px solid rgba(183, 110, 121, 0.15);
+            border-radius: 16px;
+            padding: 18px;
+            margin-bottom: 14px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 8px 20px rgba(183, 110, 121, 0.06);
+            transition: transform 0.2s ease;
+        }
+
+        .menu-item:active {
+            transform: scale(0.98);
+        }
+
+        .item-info {
+            flex: 1;
+        }
+
+        .item-name {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.15rem;
+            color: var(--dark-pink);
+            margin-bottom: 5px;
+            font-weight: 600;
+        }
+
+        .item-description {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            line-height: 1.4;
+        }
+
+        /* Footer */
+        footer {
+            margin-top: 50px;
+            text-align: center;
+            font-size: 0.8rem;
+            color: var(--rose-gold);
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Los 25 <br>de Donna</h1>
+        <p>Menú de Cócteles</p>
+        <div class="divider"></div>
+    </header>
+
+    <main>
+        <!-- SECCIÓN 1 -->
+        <div class="section-title">Los Favoritos</div>
+        
+        <div class="menu-item">
+            <div class="item-info">
+                <div class="item-name">Semen de Pitufo</div>
+                <div class="item-description">Divertido, azul y tropical. Una mezcla dulce perfecta para celebrar.</div>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-info">
+                <div class="item-name">Mojito</div>
+                <div class="item-description">Ron, menta fresca, azúcar y un toque de limón. El clásico refrescante.</div>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-info">
+                <div class="item-name">Tequila Sunrise</div>
+                <div class="item-description">Tequila y jugo de naranja con un delicado toque de granadina.</div>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-info">
+                <div class="item-name">Chelada</div>
+                <div class="item-description">Cerveza helada con jugo de limón y un elegante borde escarchado.</div>
+            </div>
+        </div>
+
+        <!-- SECCIÓN 2 -->
+        <div class="section-title">Especial Margaritas</div>
+
+        <div class="menu-item">
+            <div class="item-info">
+                <div class="item-name">Margarita Clásica</div>
+                <div class="item-description">El equilibrio perfecto entre tequila, triple sec y limón fresco.</div>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-info">
+                <div class="item-name">Margarita Blue</div>
+                <div class="item-description">Un giro vibrante con Blue Curaçao para darle color a la noche.</div>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-info">
+                <div class="item-name">Margarita Maracumango</div>
+                <div class="item-description">Fusión tropical de tequila con la dulzura del maracuyá y mango.</div>
+            </div>
+        </div>
+
+        <!-- SECCIÓN 3 -->
+        <div class="section-title">Dulces & Cremosos</div>
+
+        <div class="menu-item">
+            <div class="item-info">
+                <div class="item-name">Saltamontes</div>
+                <div class="item-description">Delicada mezcla de licor de menta, cacao y crema. Un postre hecho cóctel.</div>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-info">
+                <div class="item-name">Saltamontes Sin Alcohol</div>
+                <div class="item-description">La frescura de la menta y el chocolate en una versión suave y ligera.</div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>Salud por los 25 años</p>
+    </footer>
+
+</body>
+</html>
